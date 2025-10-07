@@ -1,0 +1,122 @@
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Raleway", sans-serif;
+  font-style: normal;
+}
+
+
+header {
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  
+}
+
+body {
+  background-color: #FBFBFB;
+}
+
+/* Navbar styling */
+.navbar {
+  width:12px ;
+  display: flex;
+  align-items: center;
+  padding: 20px 80px;
+  text-decoration: none;
+}
+
+/* Logo section */
+#logo{
+    width: 10rem;
+    height: 10rem;
+    display:flex;
+}
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  margin: 2rem;
+}
+
+
+/* Contact button */
+.contact-btn {
+  
+  text-decoration: none;
+  background-color: #0b6d8a;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  font-weight: 500;
+ 
+}
+/* hero section */
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  height: 50vh;
+  margin-top: 20px;
+}
+
+p{
+  margin-top: 27px;
+font-size: 47px;
+width: 73%;
+line-height: 1.2;
+padding: 5px 24px;
+}
+
+
+.second-p{
+  font-size: 18px;
+  width: 75%;
+  line-height: 1.2;
+  padding: 10px 24px;
+
+}
+.colored-p {
+  color: #0b6d8a;
+}
+
+.hero-btns{
+   padding: 10px 24px;
+}
+
+.hero-btn1{
+ 
+  text-decoration: none;
+  background-color: #0b6d8a;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  font-weight: 500;
+  margin-right: 20px;
+  border-color:#0b6d8a ;
+}
+
+.hero-btn2{
+  background-color: #A9DCF2B2;  
+  text-decoration: none;
+  color:#0b6d8a;
+  padding: 10px 24px;
+  border-radius: 25px;
+  font-weight: 500;
+  border-color:#A9DCF2B2;
+}
+
+.hero-img{
+  margin-top: 20px;
+  border-radius: 25px;
+  height: 57vh;
+  margin-left: 0;
+}
